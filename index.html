@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>دليل الغياب | كتالوج ثانوية عروة بن الزبير | Urwah ibn Al-Zubayr High School</title>
+<style>
+:root{--navy:#132e43;--deep:#0a1d2c;--muted:#51616a;--gold:#b28b48;--paper:#fffdf8;--line:#dfd9cc;--canvas:#f0ede5}
+*{box-sizing:border-box}
+body{margin:0;color:var(--deep);background:var(--canvas);font-family:"Geeza Pro",Tahoma,Arial,sans-serif;line-height:1.65}
+button,select{font:inherit}button,a,select{touch-action:manipulation}a{color:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid #a56e25;outline-offset:4px}
+[hidden]{display:none!important}
+.mast{background:var(--deep);color:#fff;border-bottom:3px solid var(--gold)}
+.mast-inner,.shell,.footer-inner{max-width:1280px;margin:auto;padding-inline:26px}
+.mast-inner{min-height:82px;display:flex;align-items:center;justify-content:space-between;gap:18px;padding-block:11px}
+.mast strong{display:block;font-size:19px}.mast small{color:#d4dce4}.year{border-inline-start:1px solid #ffffff40;padding-inline-start:20px;color:#f1d5a3;white-space:nowrap}
+.shell{display:grid;grid-template-columns:224px minmax(0,1fr);gap:24px;padding-block:25px 37px;align-items:start}
+.index{position:sticky;top:16px;border:1px solid var(--line);border-radius:15px;background:var(--paper);padding:15px}
+.index h2{font-size:16px;margin:0 8px 10px}.index a{display:block;text-decoration:none;padding:9px 10px;border-radius:7px;font-size:14px}.index a[aria-current]{background:var(--navy);color:white}.index a:hover:not([aria-current]){background:#eee8db}
+.book{min-width:0}.sheet{background:var(--paper);border:1px solid var(--line);border-radius:16px;box-shadow:0 10px 32px #122c4010;padding:clamp(17px,3vw,40px)}
+.cover{background:radial-gradient(ellipse at 20% 0,#2b4c5e 0,transparent 62%),linear-gradient(145deg,#17364c,#0a1d2c);color:#fff9ef;padding:clamp(22px,5vw,62px);border:1px solid #795d34;min-height:540px;display:flex;flex-direction:column;justify-content:center;position:relative}
+.cover:before{content:"";position:absolute;inset:11px;border:1px solid #d4ae6659;border-radius:10px;pointer-events:none}
+.kicker{font-weight:700;font-size:15px;color:#735020;margin:0 0 6px}.cover .kicker{color:#f2d49b}
+h1,h2,p{margin-block-start:0}h1{font-size:clamp(32px,5vw,63px);line-height:1.2;max-width:690px;margin-bottom:14px}h2{font-size:clamp(24px,3vw,34px);line-height:1.35;margin-bottom:10px}
+.cover .lead{color:#e1e8ec;font-size:clamp(16px,2vw,22px);max-width:670px;margin-bottom:26px}
+.rule{width:78px;border:0;border-top:2px solid #dcba7f;margin:0 0 22px}
+.cover dl{display:flex;gap:15px 35px;flex-wrap:wrap;margin:30px 0 0;padding-top:18px;border-top:1px solid #ffffff34}
+dt{color:#d0dae2;font-size:13px}dd{margin:0;font-weight:700}
+.button{display:inline-block;width:fit-content;padding:8px 14px;border:1px solid #bcb3a2;border-radius:8px;background:var(--paper);color:var(--deep);font-weight:700;text-decoration:none}
+.primary{background:#efd3a0;border-color:#efd3a0}.button:hover{filter:brightness(.95)}
+.intro,.note{padding:12px 15px;background:#f5efe1;border-inline-start:3px solid var(--gold);border-radius:6px;color:#483822}
+.note{margin:18px 0 0;font-size:14px}.source-info{margin:19px 0 0;color:var(--muted);font-size:14px}
+table{width:100%;border-collapse:separate;border-spacing:0;border:1px solid var(--line);border-radius:9px;overflow:hidden;font-size:15px}
+.numcol{width:8%}.statecol{width:13%}
+thead{background:var(--navy);color:#fff}
+th,td{padding:9px 5px;text-align:center;border-block-end:1px solid var(--line);border-inline-end:1px solid var(--line)}
+thead th{border-color:#ffffff28;font-size:14px}
+tbody tr:nth-child(even){background:#f5f2e9}
+tr:last-child td,tr:last-child .number{border-block-end:none}
+.action{text-align:start;padding:10px 12px;font-weight:600}
+.status{display:inline-block;min-width:46px;border-radius:20px;padding:1px 7px;font-size:13px;font-weight:700}
+.present{background:#e1eee6;color:#1c5638}.absent{background:#f7e3df;color:#832f2b}
+.controls{display:flex;align-items:center;justify-content:space-between;gap:7px;margin-top:16px}.controls span{color:var(--muted);font-size:14px}.controls a[aria-disabled]{visibility:hidden}
+.form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-block:18px}
+fieldset{min-width:0;border:1px solid var(--line);border-radius:9px;padding:12px;margin:0}
+legend{font-weight:700;padding-inline:6px}.field{display:grid;gap:4px;margin-block:4px 10px}select{width:100%;min-height:40px;border:1px solid #bcb3a2;border-radius:7px;background:white;color:inherit;padding:5px 8px}
+.result{padding:16px;background:#edf3f3;border-inline-start:3px solid #30596b;border-radius:8px}.result p{margin:0 0 7px}.result p:last-child{margin-bottom:0}
+.originals{display:flex;gap:8px;flex-wrap:wrap}.scan{margin:14px 0 0}.scan img{display:block;width:min(100%,900px);height:auto;margin:auto}
+footer{border-block-start:1px solid var(--line);color:var(--muted);font-size:14px}.footer-inner{padding-block:14px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:3px 16px}
+@media(max-width:900px){.shell{grid-template-columns:1fr;gap:12px}.index{position:static;display:flex;align-items:center;gap:6px;flex-wrap:wrap;padding:8px}.index h2{display:none}.index a{padding:6px 9px}.mast-inner,.shell,.footer-inner{padding-inline:13px}}
+@media(max-width:660px){
+.mast strong{font-size:16px}.mast small,.year{font-size:12px}.year{padding-inline-start:9px}.cover{min-height:0;padding:38px 24px}.sheet:not(.cover){padding:16px}.form-grid{gap:7px}
+table,tbody{display:block;border:0;overflow:visible}thead{position:absolute;clip-path:inset(100%);width:1px;height:1px;overflow:hidden}
+tbody{display:grid;gap:12px}tbody tr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border:1px solid var(--line);border-radius:9px;overflow:hidden}
+tbody tr td,tbody tr th{border:0}.number,.action{grid-column:1/-1}.number{text-align:start;padding:5px 10px;background:var(--navy);color:white}.number::before{content:"الحالة "}
+td[data-label]{padding:6px 3px;display:grid;justify-items:center;gap:3px}td[data-label]::before{content:attr(data-label);font-size:12px;color:var(--muted)}.action{border-top:1px solid var(--line);background:#ffffff90}
+}
+@media(prefers-reduced-motion:no-preference){.sheet.current{animation:arrive .22s ease-out}@keyframes arrive{from{opacity:.68;transform:translateX(5px)}to{opacity:1;transform:none}}}
+@media print{body{background:white}.index,.controls,.originals,#explorer,#original,.cover .button{display:none!important}.shell{display:block;padding:0}.sheet[hidden]:not(#explorer):not(#original){display:block!important}.sheet{box-shadow:none;margin:0 0 16px;padding:12px;break-before:page}.cover{min-height:0;break-before:auto;background:white;color:black}.cover .lead,dt,.cover .kicker{color:#222}tr{break-inside:avoid}thead{display:table-header-group}}
+.catalog{max-width:1400px;margin:auto;padding:0 20px 20px}
+.reader-bar{display:flex;align-items:center;justify-content:center;gap:10px;padding:10px 0;position:sticky;top:0;z-index:5;background:var(--canvas)}
+.reader-bar #counter{min-width:90px;text-align:center;font-size:13px;color:var(--muted)}
+.reader-bar [aria-disabled]{opacity:.38}
+.book{position:relative;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));max-width:1320px;margin:auto;border-radius:13px;perspective:1700px;touch-action:pan-y}
+.book.single{display:block;max-width:665px}
+.book .sheet{padding:clamp(16px,2.6vw,36px);min-width:0;display:flex;flex-direction:column;box-shadow:0 16px 28px #132e4320;position:relative;background-image:linear-gradient(to left,#fffdf8 90%,#ede6d7);border-radius:0 12px 12px 0}
+.book .sheet:nth-child(odd):not(.cover){background-image:linear-gradient(to right,#fffdf8 90%,#ede6d7);border-radius:12px 0 0 12px}
+.book .cover{background:radial-gradient(ellipse at 15% 0,#2b4c5e 0,transparent 62%),linear-gradient(145deg,#17364c,#0a1d2c);padding:clamp(28px,5vw,60px);border-radius:13px;min-height:560px}
+.book .cover h1{font-size:clamp(35px,5vw,57px)}
+.book .cover .folio{color:#edd09b;border-color:#ffffff35}
+.book .cover .rule{margin-inline:0 auto}
+.folio{width:100%;padding-top:6px;border-top:1px solid var(--line);margin:auto 0 0;color:var(--muted);font-size:13px;text-align:center}
+.folio::before{content:"";display:block;height:3px}
+.book .cover .folio{margin-top:24px}
+.book table{margin-bottom:14px}.book .action{font-weight:500}
+.book .status{min-width:0;padding-inline:6px}
+.book h2{font-size:clamp(23px,2.5vw,32px)}.book h3{margin:3px 0 5px;font-size:17px;color:var(--navy)}
+.book ul{margin:0 0 14px;padding-inline-start:22px}.book li+li{margin-top:5px}
+.book .source-info{margin:3px 0 16px}
+.toc{list-style:none;margin:12px 0 34px;padding:0}
+.toc a{display:block;padding:10px;border-bottom:1px solid var(--line);text-decoration:none;font-weight:700}
+.toc a::after{content:"←";float:left;color:#8c6530}.toc a:hover{background:#efe8da}
+.hint{margin:13px 0 0;text-align:center;color:var(--muted);font-size:13px}
+.book .result{margin-bottom:20px}
+.book tr:target{background:#fff0c8}
+@media(min-width:950px){.book:not(.single) .sheet{min-height:610px}}
+@media(max-width:949px){.book{display:block;max-width:680px}.book .sheet,.book .sheet:nth-child(odd):not(.cover){border-radius:12px;background-image:linear-gradient(to left,#fffdf8 94%,#eee7db)}}
+@media(max-width:465px){.catalog{padding-inline:8px}.reader-bar{gap:5px}.reader-bar .button{font-size:12px;padding:7px}.reader-bar #counter{min-width:64px;font-size:11px}.book .cover{min-height:460px}}
+@media print{.reader-bar,.hint,#explorer{display:none!important}.catalog,.book{display:block;max-width:none;padding:0}.book .sheet{border:0;border-radius:0;background:#fff;box-shadow:none;min-height:0}.book .cover{background:white;color:black;border:0;min-height:0}.book .cover .folio{color:var(--muted)}}
+</style></head>
+<body><header class="mast"><div class="mast-inner"><div><small>دولة الكويت · وزارة التربية</small><strong>ثانوية عروة بن الزبير</strong><small lang="en" dir="ltr">Urwah ibn Al-Zubayr High School</small></div><div class="year">العام الدراسي <bdi>٢٠٢٦ / ٢٠٢٧</bdi></div></div></header>
+
+<main class="catalog">
+<nav class="reader-bar" aria-label="التنقل في الكتالوج"><a class="button" id="prev" aria-label="الصفحة السابقة">→ السابق</a><span id="counter" aria-live="polite"></span><a class="button" href="#contents">الفهرس</a><a class="button primary" id="next" aria-label="الصفحة التالية">التالي ←</a></nav>
+<div class="book" aria-label="صفحات الكتالوج">
+<section id="cover" class="sheet cover" aria-labelledby="cover-title">
+<p class="kicker">المرحلة الثانوية · المادة الخامسة</p><hr class="rule"><h1 id="cover-title" tabindex="-1">الإجراءات المتبعة في حالات الغياب</h1>
+<p class="lead">بعذر مقبول أو بعذر غير مقبول، حسب اللائحة التنظيمية للتعليم للمرحلة الثانوية.</p><a class="button primary" href="#contents">افتح الكتالوج ←</a>
+<dl><div><dt>إدارة المدرسة</dt><dd>ثانوية عروة بن الزبير</dd></div><div><dt>مدير المدرسة</dt><dd>أ. صالح مخلد المطيري</dd></div><div><dt>إعداد</dt><dd>أ. علي منصوري</dd></div></dl>
+<p class="folio" aria-hidden="true">١</p></section>
+<section id="contents" class="sheet" aria-labelledby="contents-title"><p class="kicker">دليل المرحلة الثانوية</p><h2 id="contents-title" tabindex="-1">فهرس الكتالوج</h2><ol class="toc"><li><a href="#attendance">الغياب اليومي</a></li><li><a href="#accepted">العذر المقبول</a></li><li><a href="#other">العذر غير المقبول</a></li><li><a href="#second">الدور الثاني</a></li><li><a href="#special">الاختبارات الخاصة</a></li><li><a href="#explorer">مستكشف الحالات</a></li><li><a href="#references">المراجع</a></li></ol><p class="folio" aria-hidden="true">٢</p></section><section id="attendance" class="sheet" aria-labelledby="attendance-title"><p class="kicker">المادتان الثانية والرابعة · ص ٥٨–٦٠، ٦٣، ١٣٣</p><h2 id="attendance-title" tabindex="-1">الغياب خلال العام الدراسي</h2><p>الغياب عن حصة واحدة دون عذر مقبول يُسجّل غيابًا عن اليوم الدراسي كله. ويُحتسب التأخر عن اللقاء الصباحي خمس مرات دون عذر مقبول يوم غياب، مع استكمال الدوام وإشعار ولي الأمر.</p>
+<p>يُسلّم العذر أو يُدخل خلال ثلاثة أيام عمل دراسية من الغياب. ويُستثنى دخول المستشفى أو العلاج بالخارج من مهلة تسليم التقرير، على أن تُبلّغ المدرسة خلال خمسة أيام عمل.</p>
+<h3>الإنذارات والحسم من نسبة نهاية العام</h3>
+<ul><li><b>بعذر مقبول:</b> تنبيه في اليوم الخامس، ثم حسم ١٪ عند ١٥ يومًا، و٢٪ عند ٢٠ يومًا، و٣٪ عند ٢٥ يومًا.</li><li><b>دون عذر مقبول:</b> حسم ١٪ عند ٥ أيام، و٢٪ عند ٨ أيام، و٣٪ عند ١١ يومًا، و٤٪ عند ١٥ يومًا.</li></ul>
+<p>تنص اللائحة على الشطب في اليوم السادس عشر للغياب دون عذر مقبول، وفي اليوم السادس والعشرين للغياب بعذر مقبول. وتوضح أن تجاوز ٢٥ يومًا بعذر أو دون عذر يؤدي إلى الشطب واحتساب السنة ضمن سنوات البقاء والرسوب.</p>
+<p>تُرفع الحالات المرضية المزمنة المستعصية إلى اللجنة الطبية وفق الضوابط الواردة في ص ٦٣. ويجوز لولي الأمر التظلم من قرار الشطب خلال عشرة أيام عمل من الإخطار لدى مراقبة الشؤون التعليمية.</p>
+<p class="source-info">ص ٦٠ تتضمن حالات مستثناة من الحسم، منها الأنشطة الرسمية المعتمدة والحالات الصحية المحددة في اللائحة.</p>
+<p class="folio" aria-hidden="true">٣</p></section><section id="accepted" class="sheet" aria-labelledby="accepted-title"><p class="kicker">المادة الخامسة · الحالات ١–٥</p><h2 id="accepted-title" tabindex="-1">الغياب بعذر مقبول</h2><p class="intro">إجراءات الغياب عن المجالات الدراسية التي تُحتسب ضمن المجموع الكلي ونسبة المتعلم.</p><table aria-label="الحالات ١ إلى ٥"><colgroup><col class="numcol"><col class="statecol" span="4"><col></colgroup><thead><tr><th scope="col" rowspan="2">رقم</th><th colspan="2" scope="colgroup">الفصل الأول</th><th colspan="2" scope="colgroup">الفصل الثاني</th><th scope="col" rowspan="2">الإجراء</th></tr><tr><th scope="col">الأعمال</th><th scope="col">النهائي</th><th scope="col">الأعمال</th><th scope="col">النهائي</th></tr></thead><tbody><tr id="accepted-row-1" tabindex="-1"><th scope="row" class="number">١</th><td data-label="الأول · الأعمال"><span class="status absent">غائب</span></td><td data-label="الأول · النهائي"><span class="status present">حضر</span></td><td data-label="الثاني · الأعمال"><span class="status present">حضر</span></td><td data-label="الثاني · النهائي"><span class="status present">حضر</span></td><td class="action">تضاف درجة الأعمال إلى درجة امتحان نهاية الفصل الدراسي الأول بحيث تصبح درجة امتحان نهاية الفصل الدراسي الأول (100) درجة.</td></tr><tr id="accepted-row-2" tabindex="-1"><th scope="row" class="number">٢</th><td data-label="الأول · الأعمال"><span class="status present">حضر</span></td><td data-label="الأول · النهائي"><span class="status absent">غائب</span></td><td data-label="الثاني · الأعمال"><span class="status present">حضر</span></td><td data-label="الثاني · النهائي"><span class="status present">حضر</span></td><td class="action">يمتحن بالمنهج كاملاً نهاية الفصل الدراسي الثاني مع احتفاظه بدرجة الأعمال للفصل الدراسي الأول.</td></tr><tr id="accepted-row-3" tabindex="-1"><th scope="row" class="number">٣</th><td data-label="الأول · الأعمال"><span class="status absent">غائب</span></td><td data-label="الأول · النهائي"><span class="status absent">غائب</span></td><td data-label="الثاني · الأعمال"><span class="status present">حضر</span></td><td data-label="الثاني · النهائي"><span class="status present">حضر</span></td><td class="action">يمتحن بالمنهج كاملاً نهاية الفصل الدراسي الثاني.</td></tr><tr id="accepted-row-4" tabindex="-1"><th scope="row" class="number">٤</th><td data-label="الأول · الأعمال"><span class="status present">حضر</span></td><td data-label="الأول · النهائي"><span class="status present">حضر</span></td><td data-label="الثاني · الأعمال"><span class="status absent">غائب</span></td><td data-label="الثاني · النهائي"><span class="status present">حضر</span></td><td class="action">تضاف درجة الأعمال إلى درجة امتحان نهاية الفصل الدراسي الثاني بحيث تصبح درجة التقييم (100) درجة نهاية الفصل الدراسي الثاني.</td></tr><tr id="accepted-row-5" tabindex="-1"><th scope="row" class="number">٥</th><td data-label="الأول · الأعمال"><span class="status present">حضر</span></td><td data-label="الأول · النهائي"><span class="status present">حضر</span></td><td data-label="الثاني · الأعمال"><span class="status present">حضر</span></td><td data-label="الثاني · النهائي"><span class="status absent">غائب</span></td><td class="action">يمتحن بالمنهج كاملاً في الدور الثاني.</td></tr></tbody></table><p class="source-info">اللائحة التنظيمية الشاملة للتعليم · ص ٦٦</p><p class="folio" aria-hidden="true">٤</p></section><section id="accepted-continued" class="sheet" aria-labelledby="accepted-continued-title"><p class="kicker">المادة الخامسة · الحالات ٦–١١</p><h2 id="accepted-continued-title" tabindex="-1">الغياب بعذر مقبول</h2><table aria-label="الحالات ٦ إلى ١١"><colgroup><col class="numcol"><col class="statecol" span="4"><col></colgroup><thead><tr><th scope="col" rowspan="2">رقم</th><th colspan="2" scope="colgroup">الفصل الأول</th><th colspan="2" scope="colgroup">الفصل الثاني</th><th scope="col" rowspan="2">الإجراء</th></tr><tr><th scope="col">الأعمال</th><th scope="col">النهائي</th><th scope="col">الأعمال</th><th scope="col">النهائي</th></tr></thead><tbody><tr id="accepted-row-6" tabindex="-1"><th scope="row" class="number">٦</th><td data-label="الأول · الأعمال"><span class="status present">حضر</span></td><td data-label="الأول · النهائي"><span class="status present">حضر</span></td><td data-label="الثاني · الأعمال"><span class="status absent">غائب</span></td><td data-label="الثاني · النهائي"><span class="status absent">غائب</span></td><td class="action">يمتحن بالمنهج كاملاً في الدور الثاني.</td></tr><tr id="accepted-row-7" tabindex="-1"><th scope="row" class="number">٧</th><td data-label="الأول · الأعمال"><span class="status absent">غائب</span></td><td data-label="الأول · النهائي"><span class="status absent">غائب</span></td><td data-label="الثاني · الأعمال"><span class="status absent">غائب</span></td><td data-label="الثاني · النهائي"><span class="status present">حضر</span></td><td class="action">يمتحن بالمنهج كاملاً ومن (100) درجة نهاية الفصل الدراسي الثاني.</td></tr><tr id="accepted-row-8" tabindex="-1"><th scope="row" class="number">٨</th><td data-label="الأول · الأعمال"><span class="status present">حضر</span></td><td data-label="الأول · النهائي"><span class="status absent">غائب</span></td><td data-label="الثاني · الأعمال"><span class="status absent">غائب</span></td><td data-label="الثاني · النهائي"><span class="status present">حضر</span></td><td class="action">يمتحن بالمنهج كاملاً نهاية الفصل الدراسي الثاني.</td></tr><tr id="accepted-row-9" tabindex="-1"><th scope="row" class="number">٩</th><td data-label="الأول · الأعمال"><span class="status absent">غائب</span></td><td data-label="الأول · النهائي"><span class="status present">حضر</span></td><td data-label="الثاني · الأعمال"><span class="status absent">غائب</span></td><td data-label="الثاني · النهائي"><span class="status present">حضر</span></td><td class="action">تضاف درجة الأعمال إلى درجة امتحان نهاية الفصل الدراسي بحيث تصبح درجة امتحان نهاية الفصل من (100) درجة للفصلين الدراسيين (الأول والثاني).</td></tr><tr id="accepted-row-10" tabindex="-1"><th scope="row" class="number">١٠</th><td data-label="الأول · الأعمال"><span class="status present">حضر</span></td><td data-label="الأول · النهائي"><span class="status absent">غائب</span></td><td data-label="الثاني · الأعمال"><span class="status absent">غائب</span></td><td data-label="الثاني · النهائي"><span class="status absent">غائب</span></td><td class="action">يمتحن بالمنهج كاملاً في الدور الثاني.</td></tr><tr id="accepted-row-11" tabindex="-1"><th scope="row" class="number">١١</th><td data-label="الأول · الأعمال"><span class="status absent">غائب</span></td><td data-label="الأول · النهائي"><span class="status absent">غائب</span></td><td data-label="الثاني · الأعمال"><span class="status absent">غائب</span></td><td data-label="الثاني · النهائي"><span class="status absent">غائب</span></td><td class="action">يمتحن بالمنهج كاملاً في الدور الثاني ومن (100) درجة.</td></tr></tbody></table><p class="source-info">اللائحة التنظيمية الشاملة للتعليم · ص ٦٦</p><p class="folio" aria-hidden="true">٥</p></section><section id="other" class="sheet" aria-labelledby="other-title"><p class="kicker">المادة الخامسة · الحالات ١–٥</p><h2 id="other-title" tabindex="-1">الغياب بعذر غير مقبول</h2><p class="intro">تُحتسب درجة صفر عند الغياب بعذر غير مقبول عن أي تقييم، سواء في الأعمال أو في الامتحان النهائي.</p><table aria-label="الحالات ١ إلى ٥"><colgroup><col class="numcol"><col class="statecol" span="4"><col></colgroup><thead><tr><th scope="col" rowspan="2">رقم</th><th colspan="2" scope="colgroup">الفصل الأول</th><th colspan="2" scope="colgroup">الفصل الثاني</th><th scope="col" rowspan="2">الإجراء</th></tr><tr><th scope="col">الأعمال</th><th scope="col">النهائي</th><th scope="col">الأعمال</th><th scope="col">النهائي</th></tr></thead><tbody><tr id="other-row-1" tabindex="-1"><th scope="row" class="number">١</th><td data-label="الأول · الأعمال"><span class="status absent">غائب</span></td><td data-label="الأول · النهائي"><span class="status present">حضر</span></td><td data-label="الثاني · الأعمال"><span class="status present">حضر</span></td><td data-label="الثاني · النهائي"><span class="status present">حضر</span></td><td class="action">تكون درجته في الأعمال صفراً في الفصل الدراسي الأول.</td></tr><tr id="other-row-2" tabindex="-1"><th scope="row" class="number">٢</th><td data-label="الأول · الأعمال"><span class="status present">حضر</span></td><td data-label="الأول · النهائي"><span class="status absent">غائب</span></td><td data-label="الثاني · الأعمال"><span class="status present">حضر</span></td><td data-label="الثاني · النهائي"><span class="status present">حضر</span></td><td class="action">تكون درجته صفراً في الامتحان النهائي في الفصل الدراسي الأول ويحتفظ بدرجة الأعمال.</td></tr><tr id="other-row-3" tabindex="-1"><th scope="row" class="number">٣</th><td data-label="الأول · الأعمال"><span class="status absent">غائب</span></td><td data-label="الأول · النهائي"><span class="status absent">غائب</span></td><td data-label="الثاني · الأعمال"><span class="status present">حضر</span></td><td data-label="الثاني · النهائي"><span class="status present">حضر</span></td><td class="action">تكون درجته في الأعمال والامتحان النهائي في الفصل الدراسي الأول صفراً.</td></tr><tr id="other-row-4" tabindex="-1"><th scope="row" class="number">٤</th><td data-label="الأول · الأعمال"><span class="status present">حضر</span></td><td data-label="الأول · النهائي"><span class="status present">حضر</span></td><td data-label="الثاني · الأعمال"><span class="status absent">غائب</span></td><td data-label="الثاني · النهائي"><span class="status present">حضر</span></td><td class="action">تكون درجته صفراً في الأعمال في الفصل الدراسي الثاني.</td></tr><tr id="other-row-5" tabindex="-1"><th scope="row" class="number">٥</th><td data-label="الأول · الأعمال"><span class="status present">حضر</span></td><td data-label="الأول · النهائي"><span class="status present">حضر</span></td><td data-label="الثاني · الأعمال"><span class="status present">حضر</span></td><td data-label="الثاني · النهائي"><span class="status absent">غائب</span></td><td class="action">تكون درجته صفراً في امتحان نهاية الفصل الدراسي الثاني، ويمتحن بالمنهج كاملاً في الدور الثاني.</td></tr></tbody></table><p class="source-info">اللائحة التنظيمية الشاملة للتعليم · ص ٦٧</p><p class="folio" aria-hidden="true">٦</p></section><section id="other-continued" class="sheet" aria-labelledby="other-continued-title"><p class="kicker">المادة الخامسة · الحالات ٦–١١</p><h2 id="other-continued-title" tabindex="-1">الغياب بعذر غير مقبول</h2><table aria-label="الحالات ٦ إلى ١١"><colgroup><col class="numcol"><col class="statecol" span="4"><col></colgroup><thead><tr><th scope="col" rowspan="2">رقم</th><th colspan="2" scope="colgroup">الفصل الأول</th><th colspan="2" scope="colgroup">الفصل الثاني</th><th scope="col" rowspan="2">الإجراء</th></tr><tr><th scope="col">الأعمال</th><th scope="col">النهائي</th><th scope="col">الأعمال</th><th scope="col">النهائي</th></tr></thead><tbody><tr id="other-row-6" tabindex="-1"><th scope="row" class="number">٦</th><td data-label="الأول · الأعمال"><span class="status present">حضر</span></td><td data-label="الأول · النهائي"><span class="status present">حضر</span></td><td data-label="الثاني · الأعمال"><span class="status absent">غائب</span></td><td data-label="الثاني · النهائي"><span class="status absent">غائب</span></td><td class="action">تكون درجته صفراً في الأعمال والامتحان النهائي في الفصل الدراسي الثاني، ويمتحن بالمنهج كاملاً في الدور الثاني.</td></tr><tr id="other-row-7" tabindex="-1"><th scope="row" class="number">٧</th><td data-label="الأول · الأعمال"><span class="status absent">غائب</span></td><td data-label="الأول · النهائي"><span class="status absent">غائب</span></td><td data-label="الثاني · الأعمال"><span class="status absent">غائب</span></td><td data-label="الثاني · النهائي"><span class="status present">حضر</span></td><td class="action">تكون درجته صفراً في الأعمال للفصلين الدراسيين الأول والثاني. تكون درجته صفراً في امتحان نهاية الفصل الدراسي الأول.</td></tr><tr id="other-row-8" tabindex="-1"><th scope="row" class="number">٨</th><td data-label="الأول · الأعمال"><span class="status present">حضر</span></td><td data-label="الأول · النهائي"><span class="status absent">غائب</span></td><td data-label="الثاني · الأعمال"><span class="status absent">غائب</span></td><td data-label="الثاني · النهائي"><span class="status present">حضر</span></td><td class="action">تكون درجته صفراً في امتحان نهاية الفصل الدراسي الأول، وتكون درجته صفراً في الأعمال في الفصل الدراسي الثاني.</td></tr><tr id="other-row-9" tabindex="-1"><th scope="row" class="number">٩</th><td data-label="الأول · الأعمال"><span class="status absent">غائب</span></td><td data-label="الأول · النهائي"><span class="status present">حضر</span></td><td data-label="الثاني · الأعمال"><span class="status absent">غائب</span></td><td data-label="الثاني · النهائي"><span class="status present">حضر</span></td><td class="action">تكون درجته صفراً في درجة الأعمال للفصلين الدراسيين الأول والثاني.</td></tr><tr id="other-row-10" tabindex="-1"><th scope="row" class="number">١٠</th><td data-label="الأول · الأعمال"><span class="status present">حضر</span></td><td data-label="الأول · النهائي"><span class="status absent">غائب</span></td><td data-label="الثاني · الأعمال"><span class="status absent">غائب</span></td><td data-label="الثاني · النهائي"><span class="status absent">غائب</span></td><td class="action">تكون درجته صفراً في امتحان نهاية الفصل الدراسي الأول، وتكون درجته صفراً في الأعمال والامتحان النهائي في الفصل الدراسي الثاني، ويمتحن بالمنهج كاملاً في الدور الثاني.</td></tr><tr id="other-row-11" tabindex="-1"><th scope="row" class="number">١١</th><td data-label="الأول · الأعمال"><span class="status absent">غائب</span></td><td data-label="الأول · النهائي"><span class="status absent">غائب</span></td><td data-label="الثاني · الأعمال"><span class="status absent">غائب</span></td><td data-label="الثاني · النهائي"><span class="status absent">غائب</span></td><td class="action">تكون درجته صفراً في الأعمال والامتحان النهائي في الفصل الدراسي الأول، وتكون درجته صفراً في الأعمال والامتحان النهائي في الفصل الدراسي الثاني، ويمتحن بالمنهج كاملاً في الدور الثاني.</td></tr></tbody></table><p class="source-info">اللائحة التنظيمية الشاملة للتعليم · ص ٦٧</p><p class="folio" aria-hidden="true">٧</p></section><section id="second" class="sheet" aria-labelledby="second-title"><p class="kicker">المادة الخامسة · ص ٦٨–٦٩</p><h2 id="second-title" tabindex="-1">الدور الثاني</h2><p class="intro">الغياب عن أي مجال دراسي في امتحانات الدور الثاني، بعذر مقبول أو دونه، يُعد رسوبًا ويُبقي المتعلم للإعادة. ويُعد راسبًا كذلك إذا لم يحقق درجة النجاح المقررة في أي مادة من مواد الدور الثاني.</p>
+<h3>مقرر الامتحان والدرجة</h3>
+<ul>
+<li>حضر امتحان الفصلين: مقرر امتحان نهاية الفصل الثاني والدور الثاني هو منهج الفصل الثاني. يحتفظ بمجموع درجات الدور الأول.</li>
+<li>غاب عن امتحان الفصل الأول بعذر مقبول وحضر الثاني: يمتحن بالمنهج كاملًا في نهاية الفصل الثاني وفي الدور الثاني. يحتفظ بمجموع درجات الدور الأول.</li>
+<li>غاب عن امتحان الفصل الأول دون عذر مقبول وحضر الثاني: يمتحن بمنهج الفصل الثاني في نهايته، وبالمنهج كاملًا في الدور الثاني. يحتفظ بمجموع درجات الدور الأول.</li>
+<li>حضر امتحان الفصل الأول وغاب عن الثاني: مقرر الدور الثاني هو المنهج كاملًا. تُعدّل درجة المجموع الكلي والنسبة في نتيجة الدور الثاني إذا كان العذر مقبولًا، ويحتفظ بمجموع درجات الدور الأول إذا كان العذر غير مقبول.</li>
+</ul>
+<p class="source-info">يعمل بدرجات المعادلات في سجل الطالب. وتستخرج الإدارة العامة للتكنولوجيا ونظم المعلومات معدل الأعمال للدور الثاني إذا غاب المتعلم بعذر مقبول عن أعمال أي فصل.</p>
+<p class="folio" aria-hidden="true">٨</p></section><section id="special" class="sheet" aria-labelledby="special-title"><p class="kicker">المواد الرابعة والسابعة والثامنة · ص ٦٤، ٧٠–٧١</p><h2 id="special-title" tabindex="-1">الاختبارات القصيرة والعملية</h2><h3>الاختبار القصير</h3>
+<p>إذا تغيب المتعلم بعذر مقبول، يُمنح فرصة لأداء اختبار قصير بديل وفق ما يقرره القسم المختص. وإذا تغيب دون عذر مقبول، تُرصد له درجة صفر في ذلك التقييم.</p>
+<h3>التربية البدنية والاختبارات خارج الجدول</h3>
+<p>في عملي التربية البدنية، الغياب بعذر مقبول في نهاية الفصل الأول يعني الامتحان بالمنهج كاملًا في نهاية الفصل الثاني. ويُطبّق عند الغياب في نهاية الفصل الثاني ما ورد في ص ٧٠–٧١ بحسب مجموع الدرجات وعدد المجالات التي رسب فيها المتعلم.</p>
+<p>في الثانوية، يمكن أن ينجح المتعلم المتغيب بعذر مقبول عن امتحان نهاية الفصل الثاني خارج الجدول في القرآن الكريم أو الدستور أو التربية البدنية أو المعلوماتية إذا بلغت درجاته النهاية الصغرى للمجال.</p>
+<h3>الاختبارات العملية</h3>
+<p>في المجالات التي تجمع بين النظري والعملي، تُرحّل درجة العملي إلى امتحان نهاية الفصل الثاني عند الغياب بعذر مقبول. وعند الغياب دون عذر يُرصد صفر في العملي، ويحق للمتعلم دخول الامتحان التحريري.</p>
+<p>للمجالات التي لها اختبار عملي فقط أحكام خاصة بالترحيل ومضاعفة درجة الفصل الأول وفرصة الدور الثاني، بحسب توقيت الغياب والعذر. ترد التفاصيل في ص ٧١.</p>
+<p class="folio" aria-hidden="true">٩</p></section><section id="explorer" class="sheet" aria-labelledby="explorer-title">
+<p class="kicker">المادة الخامسة</p><h2 id="explorer-title" tabindex="-1">استكشف حالة غياب</h2><p>اختر نوع العذر وحالة الحضور في التقييمات الأربعة لعرض الإجراء الوارد في الجدول.</p>
+<form id="lookup">
+<label class="field">نوع العذر<select name="type"><option value="accepted">عذر مقبول</option><option value="other">عذر غير مقبول</option></select></label>
+<div class="form-grid">
+<fieldset><legend>الفصل الأول</legend><label class="field">الأعمال<select name="firstWork"><option value="">اختر الحالة</option><option value="0">حضر</option><option value="1">غائب</option></select></label><label class="field">الامتحان النهائي<select name="firstExam"><option value="">اختر الحالة</option><option value="0">حضر</option><option value="1">غائب</option></select></label></fieldset>
+<fieldset><legend>الفصل الثاني</legend><label class="field">الأعمال<select name="secondWork"><option value="">اختر الحالة</option><option value="0">حضر</option><option value="1">غائب</option></select></label><label class="field">الامتحان النهائي<select name="secondExam"><option value="">اختر الحالة</option><option value="0">حضر</option><option value="1">غائب</option></select></label></fieldset>
+</div>
+</form><div class="result" aria-live="polite"></div>
+<p class="folio" aria-hidden="true">١٠</p></section>
+<section id="references" class="sheet" aria-labelledby="references-title"><p class="kicker">مصادر الدليل</p><h2 id="references-title" tabindex="-1">المراجع ومراجعة الجداول</h2><p><strong>المرجع:</strong> اللائحة التنظيمية الشاملة للتعليم في وزارة التربية، سنة الإعداد ٢٠٢٦.</p>
+<ul><li>ص ٥٨–٦٠ و٦٣: تسجيل الغياب والأعذار والاستثناءات والتظلم.</li><li>ص ٦٤: ضوابط الاختبار القصير.</li><li>ص ٦٦–٦٧: جدولَا الغياب بعذر مقبول وبعذر غير مقبول.</li><li>ص ٦٨–٧١: الدور الثاني والاختبارات خارج الجدول.</li><li>ص ١٣٣: الإنذارات والحسم للمرحلة الثانوية.</li></ul>
+<p class="source-info">إدارة ثانوية عروة بن الزبير · مدير المدرسة أ. صالح مخلد المطيري</p>
+<p class="folio" aria-hidden="true">١١</p></section></div>
+<p class="hint">قلّب الصفحات بالأزرار أو بأسهم لوحة المفاتيح أو بالسحب على الجوال.</p>
+</main><footer><div class="footer-inner"><span>إدارة ثانوية عروة بن الزبير</span><span>مدير المدرسة · أ. صالح مخلد المطيري</span></div></footer>
+<script>const cases = {"accepted": [[1, true, false, false, false, "تضاف درجة الأعمال إلى درجة امتحان نهاية الفصل الدراسي الأول بحيث تصبح درجة امتحان نهاية الفصل الدراسي الأول (100) درجة."], [2, false, true, false, false, "يمتحن بالمنهج كاملاً نهاية الفصل الدراسي الثاني مع احتفاظه بدرجة الأعمال للفصل الدراسي الأول."], [3, true, true, false, false, "يمتحن بالمنهج كاملاً نهاية الفصل الدراسي الثاني."], [4, false, false, true, false, "تضاف درجة الأعمال إلى درجة امتحان نهاية الفصل الدراسي الثاني بحيث تصبح درجة التقييم (100) درجة نهاية الفصل الدراسي الثاني."], [5, false, false, false, true, "يمتحن بالمنهج كاملاً في الدور الثاني."], [6, false, false, true, true, "يمتحن بالمنهج كاملاً في الدور الثاني."], [7, true, true, true, false, "يمتحن بالمنهج كاملاً ومن (100) درجة نهاية الفصل الدراسي الثاني."], [8, false, true, true, false, "يمتحن بالمنهج كاملاً نهاية الفصل الدراسي الثاني."], [9, true, false, true, false, "تضاف درجة الأعمال إلى درجة امتحان نهاية الفصل الدراسي بحيث تصبح درجة امتحان نهاية الفصل من (100) درجة للفصلين الدراسيين (الأول والثاني)."], [10, false, true, true, true, "يمتحن بالمنهج كاملاً في الدور الثاني."], [11, true, true, true, true, "يمتحن بالمنهج كاملاً في الدور الثاني ومن (100) درجة."]], "other": [[1, true, false, false, false, "تكون درجته في الأعمال صفراً في الفصل الدراسي الأول."], [2, false, true, false, false, "تكون درجته صفراً في الامتحان النهائي في الفصل الدراسي الأول ويحتفظ بدرجة الأعمال."], [3, true, true, false, false, "تكون درجته في الأعمال والامتحان النهائي في الفصل الدراسي الأول صفراً."], [4, false, false, true, false, "تكون درجته صفراً في الأعمال في الفصل الدراسي الثاني."], [5, false, false, false, true, "تكون درجته صفراً في امتحان نهاية الفصل الدراسي الثاني، ويمتحن بالمنهج كاملاً في الدور الثاني."], [6, false, false, true, true, "تكون درجته صفراً في الأعمال والامتحان النهائي في الفصل الدراسي الثاني، ويمتحن بالمنهج كاملاً في الدور الثاني."], [7, true, true, true, false, "تكون درجته صفراً في الأعمال للفصلين الدراسيين الأول والثاني. تكون درجته صفراً في امتحان نهاية الفصل الدراسي الأول."], [8, false, true, true, false, "تكون درجته صفراً في امتحان نهاية الفصل الدراسي الأول، وتكون درجته صفراً في الأعمال في الفصل الدراسي الثاني."], [9, true, false, true, false, "تكون درجته صفراً في درجة الأعمال للفصلين الدراسيين الأول والثاني."], [10, false, true, true, true, "تكون درجته صفراً في امتحان نهاية الفصل الدراسي الأول، وتكون درجته صفراً في الأعمال والامتحان النهائي في الفصل الدراسي الثاني، ويمتحن بالمنهج كاملاً في الدور الثاني."], [11, true, true, true, true, "تكون درجته صفراً في الأعمال والامتحان النهائي في الفصل الدراسي الأول، وتكون درجته صفراً في الأعمال والامتحان النهائي في الفصل الدراسي الثاني، ويمتحن بالمنهج كاملاً في الدور الثاني."]]};
+const book = document.querySelector('.book');
+const pages = [...book.querySelectorAll('.sheet')];
+const wide = matchMedia('(min-width: 950px)');
+const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+const number = new Intl.NumberFormat('ar-KW-u-nu-arab');
+const prev = document.getElementById('prev');
+const next = document.getElementById('next');
+const counter = document.getElementById('counter');
+let visibleStart = -1;
+let turn;
+
+function render(moveFocus = false) {
+  const target = document.getElementById(location.hash.slice(1));
+  const page = target?.closest('.sheet') ?? pages[0];
+  const selected = pages.indexOf(page);
+  const double = wide.matches && selected > 0;
+  const first = double ? selected - (selected + 1) % 2 : selected;
+  const last = double ? Math.min(first + 1, pages.length - 1) : first;
+  pages.forEach((leaf, i) => { leaf.hidden = i < first || i > last; });
+  book.classList.toggle('single', !double);
+
+  for (const [link, index] of [[prev, double && first > 1 ? first - 2 : first - 1], [next, last + 1]]) {
+    if (pages[index]) {
+      link.href = '#' + pages[index].id;
+      link.removeAttribute('aria-disabled');
+    } else {
+      link.removeAttribute('href');
+      link.setAttribute('aria-disabled','true');
+    }
+  }
+  counter.textContent = (first === last ? number.format(first + 1) : number.format(first + 1) + '–' + number.format(last + 1)) + ' من ' + number.format(pages.length);
+
+  if (visibleStart !== first) {
+    turn?.cancel();
+    if (moveFocus && !reducedMotion.matches) {
+      const forward = first > visibleStart;
+      const leaf = pages[forward ? first : last];
+      const origin = double ? (forward ? 'left center' : 'right center') : 'right center';
+      turn = leaf.animate([
+        {transformOrigin:origin,transform:'rotateY('+(forward ? -78 : 78)+'deg)',filter:'brightness(.84)'},
+        {transformOrigin:origin,transform:'rotateY(0deg)',filter:'brightness(1)'}
+      ], {duration:470,easing:'cubic-bezier(.2,.7,.23,1)'});
+    }
+  }
+  visibleStart = first;
+  if (moveFocus) {
+    const destination = target?.matches('tr') ? target : page.querySelector('h1,h2');
+    destination.focus({preventScroll:true});
+    if (target?.matches('tr')) target.scrollIntoView({block:'center'});
+    else window.scrollTo(0,0);
+  }
+}
+function follow(link) {
+  if (link.hasAttribute('href')) location.hash = link.hash;
+}
+window.addEventListener('hashchange', () => render(true));
+wide.addEventListener('change', () => render());
+document.addEventListener('keydown', event => {
+  if (event.target.closest('select,input,textarea,button') || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
+  const link = {ArrowLeft:next,ArrowRight:prev}[event.key];
+  if (link && link.hasAttribute('href')) {
+    event.preventDefault();
+    follow(link);
+  }
+});
+let touchStart;
+book.addEventListener('touchstart', event => {
+  touchStart = event.touches.length === 1 && !event.target.closest('a,button,select') ? event.touches[0] : null;
+}, {passive:true});
+book.addEventListener('touchcancel', () => { touchStart = null; });
+book.addEventListener('touchend', event => {
+  if (!touchStart) return;
+  const {clientX,clientY} = event.changedTouches[0];
+  const dx = clientX - touchStart.clientX;
+  const dy = clientY - touchStart.clientY;
+  touchStart = null;
+  if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy) * 1.5) {
+    if (event.cancelable) event.preventDefault();
+    follow(dx > 0 ? next : prev);
+  }
+});
+const lookup = document.getElementById('lookup');
+const result = document.querySelector('.result');
+function findCase() {
+  const data = new FormData(lookup);
+  const type = data.get('type');
+  const selected = ['firstWork','firstExam','secondWork','secondExam'].map(key => data.get(key));
+  result.replaceChildren();
+  if (selected.includes('')) {
+    result.textContent = 'أكمل اختيارات الحضور لعرض الإجراء.';
+    return;
+  }
+  const row = cases[type].find(row => selected.every((value,i) => (value === '1') === row[i+1]));
+  if (!row) {
+    result.textContent = 'هذه الحالة غير مدرجة في جدول اللائحة لهذا النوع من العذر.';
+    return;
+  }
+  const link = document.createElement('a');
+  link.href = '#' + type + '-row-' + row[0];
+  link.textContent = 'الحالة ' + number.format(row[0]);
+  result.append(link, ' — ' + row[5]);
+}
+lookup.addEventListener('change',findCase);
+lookup.addEventListener('submit',event => event.preventDefault());
+findCase();
+render(Boolean(location.hash));
+</script></body></html>

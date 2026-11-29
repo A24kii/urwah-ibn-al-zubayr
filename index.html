@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="ar" dir="rtl">
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>دليل الغياب | كتالوج ثانوية عروة بن الزبير | Urwah ibn Al-Zubayr High School</title>
+<title>دليل الغياب | كتالوج ثانوية عروة بن الزبير</title>
 <style>
 :root{--navy:#132e43;--deep:#0a1d2c;--muted:#51616a;--gold:#b28b48;--paper:#fffdf8;--line:#dfd9cc;--canvas:#f0ede5}
 *{box-sizing:border-box}
@@ -86,8 +86,15 @@ td[data-label]{padding:6px 3px;display:grid;justify-items:center;gap:3px}td[data
 @media(max-width:949px){.book{display:block;max-width:680px}.book .sheet,.book .sheet:nth-child(odd):not(.cover){border-radius:12px;background-image:linear-gradient(to left,#fffdf8 94%,#eee7db)}}
 @media(max-width:465px){.catalog{padding-inline:8px}.reader-bar{gap:5px}.reader-bar .button{font-size:12px;padding:7px}.reader-bar #counter{min-width:64px;font-size:11px}.book .cover{min-height:460px}}
 @media print{.reader-bar,.hint,#explorer{display:none!important}.catalog,.book{display:block;max-width:none;padding:0}.book .sheet{border:0;border-radius:0;background:#fff;box-shadow:none;min-height:0}.book .cover{background:white;color:black;border:0;min-height:0}.book .cover .folio{color:var(--muted)}}
+
+.book .cover{background:#102d41;color:#ffffff;border-color:#bc9553}
+.book .cover .lead,.book .cover dt{color:#f2f5f8}
+.book .cover .kicker,.book .cover .folio{color:#ffe0a3}
+.book .cover .primary{background:#ffdf9e;border-color:#ffdf9e;color:#102337}
+.credit{padding:10px 14px;margin:4px 0 20px;border-inline-start:3px solid var(--gold);background:#f4eedf;color:var(--deep);font-weight:700}
+@media print{.book .cover{background:#fff;color:#111}.book .cover .lead,.book .cover dt,.book .cover .kicker,.book .cover .folio{color:#222}}
 </style></head>
-<body><header class="mast"><div class="mast-inner"><div><small>دولة الكويت · وزارة التربية</small><strong>ثانوية عروة بن الزبير</strong><small lang="en" dir="ltr">Urwah ibn Al-Zubayr High School</small></div><div class="year">العام الدراسي <bdi>٢٠٢٦ / ٢٠٢٧</bdi></div></div></header>
+<body><header class="mast"><div class="mast-inner"><div><small>دولة الكويت · وزارة التربية</small><strong>ثانوية عروة بن الزبير</strong></div><div class="year">العام الدراسي <bdi>٢٠٢٦ / ٢٠٢٧</bdi></div></div></header>
 
 <main class="catalog">
 <nav class="reader-bar" aria-label="التنقل في الكتالوج"><a class="button" id="prev" aria-label="الصفحة السابقة">→ السابق</a><span id="counter" aria-live="polite"></span><a class="button" href="#contents">الفهرس</a><a class="button primary" id="next" aria-label="الصفحة التالية">التالي ←</a></nav>
@@ -134,9 +141,10 @@ td[data-label]{padding:6px 3px;display:grid;justify-items:center;gap:3px}td[data
 <section id="references" class="sheet" aria-labelledby="references-title"><p class="kicker">مصادر الدليل</p><h2 id="references-title" tabindex="-1">المراجع ومراجعة الجداول</h2><p><strong>المرجع:</strong> اللائحة التنظيمية الشاملة للتعليم في وزارة التربية، سنة الإعداد ٢٠٢٦.</p>
 <ul><li>ص ٥٨–٦٠ و٦٣: تسجيل الغياب والأعذار والاستثناءات والتظلم.</li><li>ص ٦٤: ضوابط الاختبار القصير.</li><li>ص ٦٦–٦٧: جدولَا الغياب بعذر مقبول وبعذر غير مقبول.</li><li>ص ٦٨–٧١: الدور الثاني والاختبارات خارج الجدول.</li><li>ص ١٣٣: الإنذارات والحسم للمرحلة الثانوية.</li></ul>
 <p class="source-info">إدارة ثانوية عروة بن الزبير · مدير المدرسة أ. صالح مخلد المطيري</p>
+<p class="credit">إعداد أ. علي منصوري</p>
 <p class="folio" aria-hidden="true">١١</p></section></div>
 <p class="hint">قلّب الصفحات بالأزرار أو بأسهم لوحة المفاتيح أو بالسحب على الجوال.</p>
-</main><footer><div class="footer-inner"><span>إدارة ثانوية عروة بن الزبير</span><span>مدير المدرسة · أ. صالح مخلد المطيري</span></div></footer>
+</main><footer><div class="footer-inner"><span>إدارة ثانوية عروة بن الزبير</span><span>مدير المدرسة · أ. صالح مخلد المطيري</span><span>إعداد أ. علي منصوري</span></div></footer>
 <script>const cases = {"accepted": [[1, true, false, false, false, "تضاف درجة الأعمال إلى درجة امتحان نهاية الفصل الدراسي الأول بحيث تصبح درجة امتحان نهاية الفصل الدراسي الأول (100) درجة."], [2, false, true, false, false, "يمتحن بالمنهج كاملاً نهاية الفصل الدراسي الثاني مع احتفاظه بدرجة الأعمال للفصل الدراسي الأول."], [3, true, true, false, false, "يمتحن بالمنهج كاملاً نهاية الفصل الدراسي الثاني."], [4, false, false, true, false, "تضاف درجة الأعمال إلى درجة امتحان نهاية الفصل الدراسي الثاني بحيث تصبح درجة التقييم (100) درجة نهاية الفصل الدراسي الثاني."], [5, false, false, false, true, "يمتحن بالمنهج كاملاً في الدور الثاني."], [6, false, false, true, true, "يمتحن بالمنهج كاملاً في الدور الثاني."], [7, true, true, true, false, "يمتحن بالمنهج كاملاً ومن (100) درجة نهاية الفصل الدراسي الثاني."], [8, false, true, true, false, "يمتحن بالمنهج كاملاً نهاية الفصل الدراسي الثاني."], [9, true, false, true, false, "تضاف درجة الأعمال إلى درجة امتحان نهاية الفصل الدراسي بحيث تصبح درجة امتحان نهاية الفصل من (100) درجة للفصلين الدراسيين (الأول والثاني)."], [10, false, true, true, true, "يمتحن بالمنهج كاملاً في الدور الثاني."], [11, true, true, true, true, "يمتحن بالمنهج كاملاً في الدور الثاني ومن (100) درجة."]], "other": [[1, true, false, false, false, "تكون درجته في الأعمال صفراً في الفصل الدراسي الأول."], [2, false, true, false, false, "تكون درجته صفراً في الامتحان النهائي في الفصل الدراسي الأول ويحتفظ بدرجة الأعمال."], [3, true, true, false, false, "تكون درجته في الأعمال والامتحان النهائي في الفصل الدراسي الأول صفراً."], [4, false, false, true, false, "تكون درجته صفراً في الأعمال في الفصل الدراسي الثاني."], [5, false, false, false, true, "تكون درجته صفراً في امتحان نهاية الفصل الدراسي الثاني، ويمتحن بالمنهج كاملاً في الدور الثاني."], [6, false, false, true, true, "تكون درجته صفراً في الأعمال والامتحان النهائي في الفصل الدراسي الثاني، ويمتحن بالمنهج كاملاً في الدور الثاني."], [7, true, true, true, false, "تكون درجته صفراً في الأعمال للفصلين الدراسيين الأول والثاني. تكون درجته صفراً في امتحان نهاية الفصل الدراسي الأول."], [8, false, true, true, false, "تكون درجته صفراً في امتحان نهاية الفصل الدراسي الأول، وتكون درجته صفراً في الأعمال في الفصل الدراسي الثاني."], [9, true, false, true, false, "تكون درجته صفراً في درجة الأعمال للفصلين الدراسيين الأول والثاني."], [10, false, true, true, true, "تكون درجته صفراً في امتحان نهاية الفصل الدراسي الأول، وتكون درجته صفراً في الأعمال والامتحان النهائي في الفصل الدراسي الثاني، ويمتحن بالمنهج كاملاً في الدور الثاني."], [11, true, true, true, true, "تكون درجته صفراً في الأعمال والامتحان النهائي في الفصل الدراسي الأول، وتكون درجته صفراً في الأعمال والامتحان النهائي في الفصل الدراسي الثاني، ويمتحن بالمنهج كاملاً في الدور الثاني."]]};
 const book = document.querySelector('.book');
 const pages = [...book.querySelectorAll('.sheet')];
